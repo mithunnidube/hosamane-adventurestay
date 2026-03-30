@@ -1021,10 +1021,6 @@ html, body {
     overflow-x: hidden;
 }
 
-* {
-    overscroll-behavior: none;
-}
-
 
 .slide img {
     width: 100%;
